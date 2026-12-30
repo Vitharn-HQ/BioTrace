@@ -4,7 +4,7 @@ import { Dna, CheckCircle, AlertTriangle, Leaf, Truck, Store, Search, Barcode } 
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, AreaChart, Area, BarChart, Bar } from 'recharts'
 import axios from 'axios'
 
-const API_URL = 'http://localhost:8008'
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8008'
 
 function App() {
   const [products, setProducts] = useState([])
